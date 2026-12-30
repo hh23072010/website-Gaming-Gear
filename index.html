@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOANG - Chuyên Gear</title>
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<style>
+  #banner1 {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/banner1.avif') center/cover no-repeat;
+}
+
+#banner2 {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/mousepad-1.avif') center/cover no-repeat;
+}
+
+#banner3 {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/keyboard-1.avif') center/cover no-repeat;
+}
+  footer a {
+    transition: color 0.2s ease;
+  }
+
+  footer a:hover {
+    color: #198754 !important;
+  }
+
+</style>
+<body class="bg-light">
+
+  <!-- 1. TOP BAR (Thông báo khuyến mãi / Freeship) -->
+  <div class="bg-dark text-white text-center py-1 small">
+    Miễn phí vận chuyển toàn quốc cho đơn hàng từ 1.000.000đ | Bảo hành chính hãng 1 đổi 1
+  </div>
+
+  <!-- 2. HEADER & NAVBAR (Logo, Tìm kiếm, Giỏ hàng, Menu danh mục) -->
+  <header class="bg-white border-bottom sticky-top">
+    <div class="container py-3">
+      <div class="row align-items-center g-3">
+        <!-- Logo -->
+        <div class="col-6 col-md-3">
+          <a href="#" class="text-decoration-none fw-bold fs-4 text-success">
+            HOANG 
+          </a>
+        </div>
+        <!-- Thanh tìm kiếm -->
+        <div class="col-12 col-md-6 order-3 order-md-2">
+          <form class="d-flex">
+            <input class="form-control me-2" type="search" placeholder="Tìm chuột gaming, lót chuột, bàn phím...">
+            <button class="btn btn-success" type="submit"><i class="bi bi-search"></i></button>
+          </form>
+        </div>
+        <!-- Tài khoản & Giỏ hàng -->
+        <div class="col-6 col-md-3 text-end order-2 order-md-3">
+          <a href="#" class="btn btn-outline-secondary btn-sm me-1" data-bs-toggle="modal" data-bs-target="#login">
+            <i class="bi bi-person"></i> Tài khoản
+            </a>
+          <a href="#" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-cart3"></i> Giỏ hàng</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu danh mục sản phẩm -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-top py-1">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+          <span class="navbar-toggler-icon"></span> Danh mục
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav gap-lg-3 fw-semibold small text-uppercase">
+            <li class="nav-item"><a class="nav-link text-success"  href="index.html">Trang Chủ</a></li>
+            <li class="nav-item"><a class="nav-link " href="sp-noi-bat.html">Sản Phẩm Nổi Bật</a></li>
+            <li class="nav-item"><a class="nav-link" href="chuot.html">Chuột Gaming</a></li>
+            <li class="nav-item"><a class="nav-link" href="lot chuot.html">Lót Chuột</a></li>
+            <li class="nav-item"><a class="nav-link" href="ban phim.html">Bàn Phím Cơ</a></li>
+            <li class="nav-item"><a class="nav-link" href="phu kien.html">Phụ Kiện & Feet</a></li>
+            <li class="nav-item"><a class="nav-link" href="gioi-thieu.html">Giới Thiệu</a></li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+ <!-- 3.CAROUSEL -->
+<section class="container my-4">
+  <div id="heroCarousel" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+    <section class="container my-4">
+    <div id="heroCarousel" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active  text-white p-4 p-md-5" style="min-height: 300px;" id="banner1">
+            <div class="h-100 d-flex flex-column justify-content-center py-2 px-md-4">
+            <span class="badge bg-success align-self-start mb-2">HÀNG MỚI VỀ</span>
+            <h1 class="fw-bold">Chuột Gaming Siêu Nhẹ Thế Hệ Mới</h1>
+            <p class="text-white-50 col-lg-7">Trọng lượng siêu nhẹ, cảm biến chính xác cao, Polling Rate lên đến 8000Hz cho FPS.</p>
+            <a href="#products" class="btn btn-success align-self-start">Mua ngay</a>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item bg-secondary text-white p-4 p-md-5" style="min-height: 300px;" id="banner2">
+            <div class="h-100 d-flex flex-column justify-content-center py-2 px-md-4">
+            <span class="badge bg-light text-dark align-self-start mb-2">NHẬT BẢN</span>
+            <h2 class="fw-bold">Lót Chuột Artisan Chính Hãng</h2>
+            <p class="text-white-50 col-lg-7">Đa dạng bề mặt và độ cứng (MID, SOFT, XSOFT), đế bám bàn ổn định.</p>
+            <a href="#products" class="btn btn-light align-self-start">Xem chi tiết</a>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item bg-success text-white p-4 p-md-5" style="min-height: 300px;" id="banner3">
+            <div class="h-100 d-flex flex-column justify-content-center py-2 px-md-4">
+            <span class="badge bg-dark align-self-start mb-2">RAPID TRIGGER</span>
+            <h2 class="fw-bold">Bàn Phím Cơ Tốc Độ Cao</h2>
+            <p class="text-white-50 col-lg-7">Phản hồi phím nhanh, tối ưu thao tác di chuyển và dừng bắn trong game cạnh tranh.</p>
+            <a href="#products" class="btn btn-dark align-self-start">Khám phá</a>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+  <!-- 4. DANH MỤC NỔI BẬT (Các ô chọn nhanh) -->
+  <section class="container my-5">
+    <h4 class="fw-bold mb-3">Danh Mục Nổi Bật</h4>
+    <div class="row row-cols-2 row-cols-md-6 g-3 text-center">
+      <div class="col">
+        <div class="card h-100 p-3 border-0 shadow-sm">
+          <i class="bi bi-mouse fs-1 text-success"></i>
+          <div class="fw-semibold mt-2 small">Chuột không dây</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-3 border-0 shadow-sm">
+          <i class="bi bi-square fs-1 text-success"></i>
+          <div class="fw-semibold mt-2 small">Lót chuột</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-3 border-0 shadow-sm">
+          <i class="bi bi-keyboard fs-1 text-success"></i>
+          <div class="fw-semibold mt-2 small">Bàn phím cơ</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-3 border-0 shadow-sm">
+          <i class="bi bi-headset fs-1 text-success"></i>
+          <div class="fw-semibold mt-2 small">Tai nghe</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-3 border-0 shadow-sm">
+          <i class="bi bi-layers fs-1 text-success"></i>
+          <div class="fw-semibold mt-2 small">Feet chuột</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 p-3 border-0 shadow-sm">
+          <i class="bi bi-tools fs-1 text-success"></i>
+          <div class="fw-semibold mt-2 small">Phụ kiện</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SẢN PHẨM BÁN CHẠY / HÀNG MỚI VỀ -->
+  <section id="products" class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4 class="fw-bold mb-0">Sản Phẩm Nổi Bật</h4>
+      <a href="sp-noi-bat.html" class="text-success text-decoration-none small fw-semibold">Xem tất cả &rarr;</a>
+    </div>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+      <!-- Sản phẩm 1 -->
+      <div class="col">
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="bg-secondary-subtle text-center overflow-hidden">
+          <img src="img/mouse-1.avif" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Chuột Pulsar X2V2">
+        </div>
+          <div class="card-body">
+            <span class="badge bg-success-subtle text-success mb-1">Pulsar</span>
+            <h6 class="card-title fw-bold">Chuột Pulsar X2V2 Wireless</h6>
+            <p class="text-danger fw-bold mb-0">2.290.000₫</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <button class="btn btn-outline-success btn-sm w-100">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 2 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm">
+        <div class="bg-secondary-subtle text-center overflow-hidden">
+          <img src="img/mousepad-1.avif" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Chuột Pulsar X2V2">
+        </div>          
+        <div class="card-body">
+            <span class="badge bg-success-subtle text-success mb-1">Artisan</span>
+            <h6 class="card-title fw-bold">Lót chuột Artisan Ninja FX Zero</h6>
+            <p class="text-danger fw-bold mb-0">1.450.000₫</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <button class="btn btn-outline-success btn-sm w-100">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 3 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm">
+        <div class="bg-secondary-subtle text-center overflow-hidden">
+          <img src="img/mouse-2.avif" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Chuột Pulsar X2V2">
+        </div>           
+        <div class="card-body">
+            <span class="badge bg-success-subtle text-success mb-1">Lamzu</span>
+            <h6 class="card-title fw-bold">Chuột Lamzu Atlantis OG V2</h6>
+            <p class="text-danger fw-bold mb-0">2.150.000₫</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <button class="btn btn-outline-success btn-sm w-100">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm 4 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm">
+        <div class="bg-secondary-subtle text-center overflow-hidden">
+          <img src="img/keyboard-1.avif" class="img-fluid w-100" style="height: 200px; object-fit: cover;" alt="Chuột Pulsar X2V2">
+        </div>           
+        <div class="card-body">
+            <span class="badge bg-success-subtle text-success mb-1">DrunkDeer</span>
+            <h6 class="card-title fw-bold">Bàn phím DrunkDeer A75 Rapid Trigger</h6>
+            <p class="text-danger fw-bold mb-0">2.890.000₫</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <button class="btn btn-outline-success btn-sm w-100">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. THƯƠNG HIỆU PHÂN PHỐI -->
+  <section class="container my-5">
+    <h4 class="fw-bold mb-3">Thương Hiệu Chính Hãng</h4>
+    <div class="row row-cols-2 row-cols-md-6 g-3 text-center">
+      <div class="col"><div class="bg-white p-3 rounded border fw-bold text-muted"><img src="img/atk.png" class="img-fluid w-100" style="height: 50px; object-fit: cover;" alt=""></div></div>
+      <div class="col"><div class="bg-white p-3 rounded border fw-bold text-muted"><img src="img/pulsar.jpe" class="img-fluid w-100" style="height: 50px; object-fit: cover;" alt=""></div></div>
+      <div class="col"><div class="bg-white p-3 rounded border fw-bold text-muted"><img src="img/lamzu.png" class="img-fluid w-100" style="height: 50px; object-fit: cover;" alt=""></div></div>
+      <div class="col"><div class="bg-white p-3 rounded border fw-bold text-muted"><img src="img/attack.png" class="img-fluid w-100" style="height: 50px; object-fit: cover;" alt=""></div></div>
+      <div class="col"><div class="bg-white p-3 rounded border fw-bold text-muted"><img src="img/aula.jpe" class="img-fluid w-100" style="height: 50px; object-fit: cover;" alt=""></div></div>
+      <div class="col"><div class="bg-white p-3 rounded border fw-bold text-muted"><img src="img/drunkdeer.png" class="img-fluid w-100" style="height: 50px; object-fit: cover;" alt=""></div></div>
+    </div>
+  </section>
+
+  <!-- 7. TIN TỨC / HƯỚNG DẪN & CAM KẾT DỊCH VỤ -->
+  <section class="container my-5">
+    <h4 class="fw-bold mb-3">Góc Chia Sẻ & Đánh Giá</h4>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden">
+          <div class="ratio ratio-16x9 bg-secondary-subtle">
+            <img src="img/mousepad-1.avif" class="w-100 h-100 object-fit-cover" alt="Lót chuột Artisan">
+          </div>
+          <div class="card-body">
+            <h6 class="card-title fw-bold">Cách chọn độ cứng lót chuột Artisan phù hợp</h6>
+            <p class="small text-muted mb-0">Tìm hiểu sự khác biệt giữa XSOFT, SOFT và MID...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="ratio ratio-16x9 bg-secondary-subtle">
+            <img src="img/mouse-3.avif" class="w-100 h-100 object-fit-cover" alt="Lót chuột Artisan">
+          </div>
+          <div class="card-body">
+            <h6 class="fw-bold">Polling Rate 8000Hz có thực sự cần thiết?</h6>
+            <p class="small text-muted mb-0">Đánh giá thực tế độ trễ và thời lượng pin khi bật 8K...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="ratio ratio-16x9 bg-secondary-subtle">
+            <img src="img/clean up.avif" class="w-100 h-100 object-fit-cover" alt="Lót chuột Artisan">
+          </div>          
+          <div class="card-body">
+            <h6 class="fw-bold">Hướng dẫn vệ sinh lót chuột vải đúng cách</h6>
+            <p class="small text-muted mb-0">Giữ bề mặt lót chuột luôn mượt mà như mới...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER (Thông tin liên hệ, Chính sách, Đăng ký nhận tin) -->
+  <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold text-success">HOANG</h5>
+          <p class="small text-white-50">Chuyên cung cấp Gaming Gear, chuột siêu nhẹ, lót chuột eSports chính hãng tại Việt Nam.</p>
+          <p class="small mb-1"><i class="bi bi-geo-alt"></i> TP. Hồ Chí Minh, Việt Nam</p>
+          <p class="small"><i class="bi bi-telephone"></i> Hotline: 0900.000.000</p>
+        </div>
+        <div class="col-md-2">
+          <h6 class="fw-bold">Hỗ Trợ</h6>
+          <ul class="list-unstyled small text-white-50">
+            <li class="mb-1"><a href="#" class="text-decoration-none text-white-50">Chính sách bảo hành</a></li>
+            <li class="mb-1"><a href="#" class="text-decoration-none text-white-50">Chính sách đổi trả</a></li>
+            <li class="mb-1"><a href="#" class="text-decoration-none text-white-50">Hướng dẫn mua hàng</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2">
+          <h6 class="fw-bold">Về Chúng Tôi</h6>
+          <ul class="list-unstyled small text-white-50">
+            <li class="mb-1"><a href="gioi-thieu.html" class="text-decoration-none text-white-50">Giới thiệu</a></li>
+            <li class="mb-1"><a href="#" class="text-decoration-none text-white-50">Liên hệ</a></li>
+            <li class="mb-1"><a href="#" class="text-decoration-none text-white-50">Tuyển dụng</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold">Đăng Ký Nhận Tin</h6>
+          <p class="small text-white-50">Nhận thông tin về hàng mới về và mã giảm giá sớm nhất.</p>
+          <form class="d-flex">
+            <input type="email" class="form-control form-control-sm me-2" placeholder="Nhập email của bạn...">
+            <button class="btn btn-success btn-sm" type="submit">Gửi</button>
+          </form>
+        </div>
+    </div>
+    <!-- map -->
+    <div class="rounded-2 overflow-hidden shadow mt-2" style="border: 1px solid rgba(255, 255, 255, 0.1); min-height: 340px; height: 100%;">
+            <iframe
+              src="https://www.google.com/maps?q=Quan+12,+Thanh+pho+Ho+Chi+Minh&output=embed"
+              width="100%"
+              height="100%"
+              style="border: 0; min-height: 340px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="map">
+            </iframe>
+          </div>
+   </div>
+      <hr class="border-secondary my-4">
+      <div class="text-center small text-white-50">
+        &copy; 2026 HOANG . Bố cục mẫu dựng bằng Bootstrap v5.3.
+      </div>
+    </div>
+  </footer>
+</body>
+<div class="modal fade" id="login" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="login-1">Đăng ký tài khoản</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="registrationForm" onsubmit="return validateForm();">
+          <div class="mb-3">
+              <label for="name" class="form-label">Họ và tên:</label>
+              <input type="text" class="form-control" id="name" name="name"
+                  placeholder="Điền đầy đủ họ và tên" required>
+          </div>
+          <div class="mb-3">
+              <label for="email" class="form-label">Địa chỉ email:</label>
+              <input type="email" class="form-control" id="email" name="email"
+                  placeholder="Nhập email" required>
+          </div>
+          <div class="mb-3">
+              <label for="password" class="form-label">Mật khẩu</label>
+              <input type="password" class="form-control" id="password" name="password"
+                  placeholder="Nhập mật khẩu" required>
+          </div>
+          <div class="mb-3">
+              <label for="confirmPassword" class="form-label">Nhập lại mật khẩu</label>
+              <input type="password" class="form-control" id="confirmPassword" name="confirmPassword"
+                  placeholder="Nhập lại mật khẩu" required>
+          </div>
+          <div class="mb-3">
+              <label class="form-label">Giới tính:</label>
+              <div>
+                  <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="gender" id="male"
+                          value="male">
+                      <label class="form-check-label" for="male">Nam</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="gender" id="female"
+                          value="female">
+                      <label class="form-check-label" for="female">Nữ</label>
+                  </div>
+              </div>
+          </div>
+          <div class="mb-3">
+              <label for="country" class="form-label">Tỉnh/Thành Phố:</label>
+              <select class="form-select" id="country" name="country" required>
+                  <option value="">Chọn vùng</option>
+                  <option value="TP.HCM">TP.HCM</option>
+                  <option value="Huế">Huế</option>
+                  <option value="Hà Nội">Hà Nội</option>
+                  <!-- Add more countries as needed -->
+              </select>
+          </div>
+          <p class="mb-0">Đã có tài khoản? <a href="#" data-bs-toggle="modal" data-bs-target="#signin" class="ms-1 text-decoration-none text-success">Đăng nhập</a></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-success w-100" onClick="dangKy()">Đăng ký</button>
+      </div>
+    </div>
+  </div>
+</div>
+          <div class="modal fade" id="signin" tabindex="-1" aria-labelledby="signinModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5" id="exampleModalLabel">Đăng nhập</h1>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <form onsubmit="return login();">
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email:</label>
+                        <input type="email" class="form-control" id="email" placeholder="Nhập email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Mật khẩu:</label>
+                        <input type="password" class="form-control" id="password" placeholder="Nhập mật khẩu">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="remember">
+                        <label class="form-check-label" for="remember">Lưu thông tin đăng nhập</label>
+                    </div>
+                </form>
+                <p class="mb-0">Chưa có tài khoản? <a href="#" data-bs-toggle="modal" data-bs-target="#login" class="ms-1 text-decoration-none text-success">Đăng ký</a></p>
+                </form>
+                </div>
+                <div class="modal-footer">
+                  <button type="submit" class="btn btn-success w-100" onClick="login()">Đăng nhập</button>
+                </div>
+              </div>
+            </div>
+          </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="cart" tabindex="-1" aria-labelledby="cartLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="cartLabel">Giỏ hàng</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Trạng thái giỏ trống -->
+        <div class="text-center py-4">
+          <i class="bi bi-cart-x fs-1 text-success"></i>
+          <div class="fw-semibold mt-2 mb-3">Hiện giỏ đang trống</div>
+          <a href="index.html" class="btn btn-success btn-sm" data-bs-dismiss="modal">Dạo shop ngay!</a>
+        </div>
+
+        <hr>
+
+        <!-- Mẫu 1 dòng sản phẩm trong giỏ (số lượng căn phải) -->
+        <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+          <div>
+            <div class="fw-semibold">không tồn tại</div>
+            <div class="small text-danger fw-bold">0₫</div>
+            <button type="button" class="btn btn-link btn-sm text-danger p-0 text-decoration-none">Xóa</button>
+          </div>
+
+          <form class="d-flex align-items-center gap-2">
+            <label for="qty-sp1" class="form-label small mb-0">Số lượng</label>
+            <input type="number" name="qty-sp1" id="qty-sp1" class="form-control form-control-sm text-end" min="1" value="1" style="width: 72px;">
+          </form>
+        </div>
+
+        <hr>
+
+        <!-- Tổng tiền -->
+        <div class="d-flex justify-content-between align-items-center">
+          <span class="fw-semibold">Tổng cộng:</span>
+          <span class="fs-5 fw-bold text-danger">0₫</span>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+        <button type="button" class="btn btn-success">Đặt hàng</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function dangKy() {
+      alert("Đăng ký tài khoản thành công!");
+      return false; // Giữ nguyên trang, không bị load lại
+    }
+  
+    function login() {
+      alert("Đăng nhập thành công!");
+      return false;
+    }
+  </script>
+</html>
